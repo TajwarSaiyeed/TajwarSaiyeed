@@ -12,10 +12,10 @@ Full stack developer and problem solver, building for the web with TypeScript an
 
 <!-- STATS:START -->
 **Stats**
-- Contributions: 13,796 (all time)
-- Current streak: 1 days
+- Contributions: 13,947 (all time)
+- Current streak: 2 days
 - Longest streak: 714 days
-- Commits this year: 294
+- Commits this year: 604
 - Stars earned: 46
 - LeetCode problems solved: 435
 <!-- STATS:END -->
